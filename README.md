@@ -1,27 +1,32 @@
-<!-- Header SVG Typing Animation -->
+<!-- INTRO HEADER -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=750&lines=SYSTEM.INIT(%22Afrizal+Aditya+Pratama%22);SA-MP+Server+Developer+%26+Infrastructure;Automated+Bot+Engineer+(Discord+%2F+TG+%2F+WA);Founder+%40+KONEKA+(koneka.web.id)" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0B1528,100:00E5FF&height=135&section=header&text=AFRIZAL%20ADITYA%20PRATAMA&fontSize=30&fontColor=FFFFFF&fontAlignY=38&desc=%40afrizalap%20%E2%80%A2%20SA-MP%20Developer%20%7C%20Discord%20Bot%20Developer&descAlignY=60&descColor=7DD3FC" width="100%" />
 </div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=850&color=00E5FF&center=true&vCenter=true&width=860&lines=Booting+Profile+%3A+Afrizal+Aditya+Pratama+(@afrizalap);Role+%3A+GTA+SA-MP+Developer+%26+Discord+Bot+Developer;Stack+%3A+Pawn+%7C+JavaScript+%7C+Python+%7C+HTML%2FCSS%2FJS+%7C+SQL;Projects+%3A+KONEKA+(koneka.web.id)+%26+Mentari+Roleplay+SA-MP" alt="Typing Intro" />
+</div>
+
+<br />
 
 <p align="center">
   <a href="https://koneka.web.id">
-    <img src="https://img.shields.io/badge/KONEKA-koneka.web.id-00F0FF?style=for-the-badge&logo=cloudflare&logoColor=000000" alt="Koneka" />
+    <img src="https://img.shields.io/badge/KONEKA-koneka.web.id-00E5FF?style=for-the-badge&logo=cloudflare&logoColor=050811" alt="KONEKA" />
   </a>
-  <img src="https://img.shields.io/badge/SA--MP-Pawn_Scripting-111111?style=for-the-badge&logo=rockstargames&logoColor=00F0FF" alt="SA-MP" />
-  <img src="https://img.shields.io/badge/Bots-Node.js_%26_Python-111111?style=for-the-badge&logo=discord&logoColor=00F0FF" alt="Discord Bots" />
-  <img src="https://img.shields.io/badge/Infra-Linux_VPS_%26_Pterodactyl-111111?style=for-the-badge&logo=linux&logoColor=00F0FF" alt="Infra" />
+  <img src="https://img.shields.io/badge/SA--MP-Developer-0B1221?style=for-the-badge&logo=rockstargames&logoColor=00E5FF" alt="SA-MP Developer" />
+  <img src="https://img.shields.io/badge/Discord-Bot_Developer-0B1221?style=for-the-badge&logo=discord&logoColor=00E5FF" alt="Discord Bot Developer" />
+  <img src="https://img.shields.io/badge/Panel-Pterodactyl_Dark_UI-0B1221?style=for-the-badge&logo=linux&logoColor=00E5FF" alt="Pterodactyl Dark UI" />
 </p>
 
 ---
 
-### `>_` SYSTEM TELEMETRY & IDENTITY
+### `>_` INTRO & OPERATOR PROFILE
 
-```yaml
-root@afrizalap:~# neofetch --profile
-
-user        : Afrizal Aditya Pratama (@afrizalap)
-role        : Game Server Developer | Bot Architect | SysAdmin
-focus       : GTA SA-MP Gamemodes, Discord-to-MySQL Sync, Custom UI Panels
-ecosystem   : KONEKA (koneka.web.id) — Game & Bot Hosting Infrastructure
-active_wip  : Mentari Roleplay SA-MP + Integrated Verification & Status Bot
-environment : Windows 11 • VS Code • Ubuntu Linux VPS • Pterodactyl ADP
+```text
++------------------------------------------------------------------------------+
+|  NAME       : Afrizal Aditya Pratama                                         |
+|  HANDLE     : @afrizalap                                                     |
+|  SPECIALTY  : SA-MP Developer • Discord Bot Developer • Dark UI & Panel      |
+|  ECOSYSTEM  : KONEKA (koneka.web.id) • Mentari Roleplay SA-MP                |
+|  WORKFLOW   : Windows 11 • VS Code • GitHub • Linux VPS / Pterodactyl        |
++------------------------------------------------------------------------------+
