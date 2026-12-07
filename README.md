@@ -1,10 +1,10 @@
-<!-- INTRO HEADER -->
+<!-- INTRO ANIMATION HEADER -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0B1528,100:00E5FF&height=135&section=header&text=AFRIZAL%20ADITYA%20PRATAMA&fontSize=30&fontColor=FFFFFF&fontAlignY=38&desc=%40afrizalap%20%E2%80%A2%20SA-MP%20Developer%20%7C%20Discord%20Bot%20Developer&descAlignY=60&descColor=7DD3FC" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=850&color=00E5FF&center=true&vCenter=true&width=860&lines=Booting+Profile+%3A+Afrizal+Aditya+Pratama+(@afrizalap);Role+%3A+GTA+SA-MP+Developer+%26+Discord+Bot+Developer;Stack+%3A+Pawn+%7C+JavaScript+%7C+Python+%7C+HTML%2FCSS%2FJS+%7C+SQL;Projects+%3A+KONEKA+(koneka.web.id)+%26+Mentari+Roleplay+SA-MP" alt="Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=850&color=00E5FF&center=true&vCenter=true&width=880&lines=Booting+%40afrizalap+--+Afrizal+Aditya+Pratama;GTA+SA-MP+Developer+%26+Discord+Bot+Developer;Languages+%3A+Pawn+%7C+JavaScript+%7C+Python+%7C+HTML%2FCSS%2FJS+%7C+SQL+%7C+Bash;Active+Builds+%3A+KONEKA+(koneka.web.id)+%26+Mentari+Roleplay+SA-MP" alt="Animated Intro" />
 </div>
 
 <br />
