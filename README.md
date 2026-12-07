@@ -52,10 +52,18 @@ Website modern dan responsif. `HTML` `CSS` `JavaScript`
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com/?user=afrizalap&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/afrizalap?style=for-the-badge&logo=github&color=6d28d9" alt="followers" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/8b5cf6/afrizalap" alt="contributions" width="95%" />
 </p>
 
 ---
 
 <p align="center"><i>Building things, solving problems, and learning something new every day. ✌️</i></p>
+
