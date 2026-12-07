@@ -1,10 +1,11 @@
 <!-- Ganti semua "USERNAME" dengan username GitHub kamu -->
 
-# Hi, I'm NAMA KAMU 👋
+# Hi, I'm Afrizal 👋
 
-**SA-MP Developer | Discord Developer | Web Developer**
+**SA-MP Developer | Web Developer**
+Developer yang fokus membangun gamemode GTA SA-MP, bot Discord, dan website modern. Suka membuat sesuatu dari nol, menyelesaikan masalah lewat kode, dan terus belajar hal baru setiap hari.
 
-📍 Kota, Indonesia
+📍 Kab.Lamongan , Indonesia
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/USERNAME_IG)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@USERNAME_TT)
