@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=220&section=header&text=Halo,%20Saya%20NAMA%20KAMU&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=230&section=header&text=NAMA%20KAMU&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=SA-MP%20Developer%20%7C%20Discord%20Developer%20%7C%20Web%20Developer&descAlignY=62&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Membangun+hal+keren+dengan+kode+%F0%9F%9A%80;Suka+belajar+teknologi+baru+%F0%9F%93%9A;Open+to+collaborate+%F0%9F%A4%9D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=%F0%9F%8E%AE+Membuat+Gamemode+GTA+SA-MP;%F0%9F%A4%96+Membangun+Bot+Discord;%F0%9F%8C%90+Mengembangkan+Website+Modern;%F0%9F%9A%80+Selalu+belajar+dan+berkembang" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,41 +23,33 @@
 ```js
 const saya = {
   nama: "NAMA KAMU",
-  lokasi: "Surakarta, Indonesia 🇮🇩",
-  peran: "Developer",
-  sedangDipelajari: ["Next.js", "TypeScript", "Cloud & DevOps"],
-  sedangDikerjakan: "Project seru yang akan segera rilis ✨",
-  tanyaSayaTentang: ["Web Development", "Coding", "Karier IT"],
-  funFact: "Ngoding sambil ngopi ☕ adalah kombinasi terbaik",
+  lokasi: "Indonesia 🇮🇩",
+  peran: ["SA-MP Developer", "Discord Developer", "Web Developer"],
+  fokus: {
+    samp: "Gamemode roleplay, sistem, dan filterscript (Pawn)",
+    discord: "Bot Discord dengan Discord.js (Node.js)",
+    web: "Website & landing page modern",
+  },
+  motto: "Code it, ship it, improve it.",
 };
 ```
 
-- 🔭 Saat ini mengerjakan **NAMA PROJECT**
-- 🌱 Sedang belajar **TEKNOLOGI BARU**
-- 💬 Tanya saya soal **TOPIK KAMU**
-- ⚡ Motto: *"Code, break, learn, repeat."*
+- 🎮 Developer **GTA SA-MP** — gamemode, sistem, dan script server
+- 🤖 Developer **Discord** — bot moderasi, musik, ekonomi, dan lainnya
+- 🌐 Developer **Website** — tampilan modern dan responsif
+- 💬 Terbuka untuk kolaborasi dan project komisi
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Bahasa Pemrograman
 
 <div align="center">
 
-**Bahasa Pemrograman**
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp,go,dart&theme=dark" alt="languages" />
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,vue,nodejs,express,laravel,flutter&theme=dark" alt="frameworks" />
-
-**Database, Tools & Cloud**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,git,github,docker,linux,vscode,figma,postman&theme=dark" alt="tools" />
+![Pawn](https://img.shields.io/badge/Pawn-SA--MP-E8590C?style=for-the-badge&logo=rockstargames&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Discord%20Bot-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML/CSS](https://img.shields.io/badge/HTML%20%2F%20CSS-Website-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 </div>
-
-> 💡 Edit daftar ikon di bagian `i=...` sesuai skill kamu. Daftar lengkap ada di [skillicons.dev](https://skillicons.dev).
 
 ---
 
@@ -84,26 +76,13 @@ const saya = {
 
 ---
 
-## 🏆 Trophy
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
-</div>
-
----
-
 ## 🌐 Hubungi Saya
 
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/USERNAME_IG)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME_LINKEDIN)
-[![Twitter/X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/USERNAME_X)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@USERNAME_YT)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@USERNAME_TT)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/ID_DISCORD)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailkamu@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://websitekamu.com)
 
 </div>
 
@@ -111,8 +90,8 @@ const saya = {
 
 <div align="center">
 
-⭐ *Kalau ada project saya yang bermanfaat, jangan lupa kasih bintang ya!* ⭐
+⭐ *Kalau project saya bermanfaat, jangan lupa kasih bintang ya!* ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
