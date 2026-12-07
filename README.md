@@ -3,6 +3,7 @@
 # Hi, I'm Afrizal 👋
 
 **SA-MP Developer | Web Developer**
+
 Developer yang fokus membangun gamemode GTA SA-MP, bot Discord, dan website modern. Suka membuat sesuatu dari nol, menyelesaikan masalah lewat kode, dan terus belajar hal baru setiap hari.
 
 📍 Kab.Lamongan , Indonesia
